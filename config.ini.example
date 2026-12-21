@@ -1,0 +1,7 @@
+# NoyAcg 每日签到配置
+# 复制本文件为 config.ini，再把等号右边的占位内容换成你的真实账号。密码按原样写，不要加引号。
+# 注意：config.ini 里是明文密码，已被 .gitignore 排除。
+
+[account]
+user = 你的用户名或邮箱
+pass = 你的密码
